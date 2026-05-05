@@ -1,0 +1,10 @@
+{
+  "name": "transient-mint-watcher",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Browser-side watcher that clicks Transient mint purchase buttons when a sale opens.",
+  "scripts": {
+    "print": "node -e \"console.log(require('fs').readFileSync('transientMintWatcher.js', 'utf8'))\""
+  },
+  "license": "UNLICENSED"
+}
